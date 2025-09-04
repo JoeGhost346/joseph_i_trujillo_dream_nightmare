@@ -304,6 +304,29 @@
             z-index: 20;
         }
 
+        /* Navigation */
+        .nav-link {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            z-index: 20;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
         /* Ground */
         .ground {
             position: absolute;
@@ -329,6 +352,7 @@
 <body>
     <div class="container">
         <h1 class="title">Dream Nightmare</h1>
+        <a href="index_2.html" class="nav-link">☀️ Day Version</a>
         
         <!-- Night sky with stars -->
         <div class="stars" id="stars"></div>
